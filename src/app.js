@@ -3,7 +3,7 @@ const cookieParser = require("cookie-parser")
 
 
 
-const app = express
+const app = express()
 
 
 app.use(express.json())
